@@ -2,9 +2,19 @@
 
 源自宙黑體（Zev Hei TC）的繁體中文可變黑體。N 完全拔腳，F 保留底腳。兩款各保留 46,847 個 Unicode 碼位、38 組異體字序列，支援字重、字寬和字面間距三軸。
 
-## 下載
+## 試字與下載
 
-在 [GitHub Releases](https://github.com/mruran/yanxu-sans-tc/releases) 找字型包。同款桌面字型選裝 OTF 或 TTF，不要同時安裝。網站優先使用 WOFF2，WOFF 作相容備援；完整字集檔案較大。
+- [線上展示：N／F、可變軸與橫直排](https://mruran.github.io/yanxu-sans-tc/)
+- [完整 RC1 字型：fonts-dist 分支](https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts)
+- [GitHub Releases](https://github.com/mruran/yanxu-sans-tc/releases)（ZIP 發布入口）
+
+只拉字型：
+
+```sh
+git clone --single-branch --branch fonts-dist https://github.com/mruran/yanxu-sans-tc.git yanxu-fonts
+```
+
+字型在 `yanxu-fonts/fonts/`。同款桌面字型選裝 OTF 或 TTF，不要同時安裝。網站優先使用 WOFF2，WOFF 作相容備援；完整字集檔案較大。
 
 RC1 是預發布候選，內嵌字型版號仍為 0.008。全量候選已完成 HarfBuzz 排版、Chrome 橫直排全字集與 OTS 檢查；保留上游兩項 Regular 相關 FontBakery 失敗。12 px 人眼判讀與 Kobo／讀墨試讀未簽核，沒有宣稱已定電子書嵌字格式。
 
