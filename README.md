@@ -6,7 +6,7 @@
 
 - [線上展示：N／F、可變軸與橫直排](https://mruran.github.io/yanxu-sans-tc/)
 - [完整 RC1 字型：fonts-dist 分支](https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts)
-- [GitHub Releases](https://github.com/mruran/yanxu-sans-tc/releases)（ZIP 發布入口）
+- [GitHub Releases](https://github.com/mruran/yanxu-sans-tc/releases)（ZIP 發布入口；可先用字型分支下載）
 
 只拉字型：
 
@@ -14,7 +14,14 @@
 git clone --single-branch --branch fonts-dist https://github.com/mruran/yanxu-sans-tc.git yanxu-fonts
 ```
 
-字型在 `yanxu-fonts/fonts/`。同款桌面字型選裝 OTF 或 TTF，不要同時安裝。網站優先使用 WOFF2，WOFF 作相容備援；完整字集檔案較大。
+字型在 `yanxu-fonts/fonts/`，共 12 個 RC1 檔案，不含開發階段測試產物。
+
+| 用途 | 資料夾 | 怎麼選 |
+| --- | --- | --- |
+| 桌面安裝 | [OTF](https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts/desktop/otf) · [TTF](https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts/desktop/ttf) | 同款選一種安裝；N、F 是不同款。 |
+| 網站 | [OTF 輪廓](https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts/web/otf) · [TTF 輪廓](https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts/web/ttf) | 優先用 WOFF2，WOFF 作相容備援。 |
+
+字型分支附原文 OFL 與 SHA-256 清單。下載後可執行 `cd yanxu-fonts/fonts && shasum -a 256 -c SHA256SUMS.txt`。
 
 RC1 是預發布候選，內嵌字型版號仍為 0.008。全量候選已完成 HarfBuzz 排版、Chrome 橫直排全字集與 OTS 檢查；保留上游兩項 Regular 相關 FontBakery 失敗。12 px 人眼判讀與 Kobo／讀墨試讀未簽核，沒有宣稱已定電子書嵌字格式。
 
