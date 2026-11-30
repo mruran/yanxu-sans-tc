@@ -1,0 +1,12 @@
+.DS_Store
+.venv/
+inputs/
+__pycache__/
+*.pyc
+/stage3/
+/stage4/
+/stage5/
+/stage6/
+/rc2/
+
+/baseline/fontbakery/*.log

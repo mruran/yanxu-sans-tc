@@ -1,0 +1,28 @@
+<!doctype html><html lang="zh-TW"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>岩序黑體 · RC1 本機驗收</title>
+<style>
+*{box-sizing:border-box}body{background:#f3f1e9;color:#202720;margin:0;font:16px/1.5 system-ui}main{max-width:1000px;margin:auto;padding:24px}
+h1{font-size:28px;margin:0}h2{font:600 16px system-ui;color:#395648}select{font:inherit;padding:6px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:12px}article{background:white;padding:14px;min-width:0;border-top:3px solid #596d55}
+.sample{font:200 23px/1.65 Active,sans-serif;font-synthesis:none;line-break:strict}
+.vertical{writing-mode:vertical-rl;height:290px}.tcy{text-combine-upright:all}.insert{display:inline-block;writing-mode:vertical-rl;font-size:.7em}
+small{display:block;color:#465245}footer{margin-top:18px}a{color:#275642}@media(max-width:620px){.cards{grid-template-columns:1fr}}
+</style><main><h1>岩序黑體 · 本機候選驗收</h1><p><label>字型檔 <select id="picker"></select></label></p>
+<small id="status"></small><div class="cards"><article><h2>橫排 · 橫行內嵌直排</h2><div class="sample">「<ruby>字<rt>ㄗˋ</rt></ruby>」的注音與標點，第<span>12</span>期（Taipei）。<span class="insert">直書</span><br>純基字與異體序列<br>兀 ／ <span id="uv">兀︀</span>　、 ／ 、︀<br>回退探針 <span id="fallback">🦦</span></div></article>
+<article><h2>直排 · 標點與縱中橫</h2><div class="sample vertical">「<ruby>字<rt id="ruby">ㄗˋ</rt></ruby>」第<span id="tcy" class="tcy">12</span>期（<span>Taipei</span>），<span id="punct">、︀。</span>兀︀。注音ㄓㄨˋ。</div></article></div>
+<article><h2>聲調記號 · 基字加組合記號</h2><div class="sample">口〫　口〬　<span class="insert">口〫　口〬</span></div></article>
+<footer><a href="index.html">N／F 展示子集</a> · <a href="LICENSE.md">OFL 授權與歸屬</a></footer></main>
+<script src="files.js"></script><script>
+const picker=document.querySelector('#picker'),statusText=document.querySelector('#status');
+for(const r of files){picker.add(new Option(r.id,r.id))}
+let previous,request=0;
+async function show(id){
+ const ticket=++request,r=files.find(x=>x.id===id);
+ const face=new FontFace('Active','url("'+r.url+'")',r.static?{}:{weight:'200 900',stretch:'75% 125%'});
+ await face.load();if(ticket!==request)return;
+ if(previous)document.fonts.delete(previous);document.fonts.add(face);previous=face;
+ for(const n of document.querySelectorAll('.sample')){n.style.fontWeight=r.static?'400':'200';n.style.fontVariationSettings=r.static?'normal':'"wght" 200,"wdth" 100,"IDSP" 0'}
+ picker.value=id;statusText.textContent=r.id+' · '+(r.static?'樣書測試 400／100／0':'測試座標 200／100／0');
+ await document.fonts.ready;await new Promise(requestAnimationFrame);return face.status;
+}
+picker.onchange=()=>show(picker.value);window.firstLoad=show(files[0].id);
+</script></html>

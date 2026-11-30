@@ -1,0 +1,10 @@
+{
+  "fontbakery": "1.1.0",
+  "fonttools": "4.69.1",
+  "opentype-sanitizer": "9.2.0",
+  "playwright": "1.65.2",
+  "brotli": "1.2.1",
+  "python": "3.12.13",
+  "os": "macOS-27.2.1-arm64-arm-64bit",
+  "ots": "ots 9.2.0"
+}

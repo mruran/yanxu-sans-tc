@@ -1,0 +1,54 @@
+[
+  {
+    "command": [
+      "fontbakery",
+      "check-opentype",
+      "--skip-network",
+      "--no-colors",
+      "--json",
+      "baseline/fontbakery/ZevHeiTC-F-VF.otf.json",
+      "inputs/VAR_OTF/ZevHeiTC-F-VF.otf"
+    ],
+    "exit": 1,
+    "log": "baseline/fontbakery/ZevHeiTC-F-VF.otf.log"
+  },
+  {
+    "command": [
+      "fontbakery",
+      "check-opentype",
+      "--skip-network",
+      "--no-colors",
+      "--json",
+      "baseline/fontbakery/ZevHeiTC-N-VF.otf.json",
+      "inputs/VAR_OTF/ZevHeiTC-N-VF.otf"
+    ],
+    "exit": 1,
+    "log": "baseline/fontbakery/ZevHeiTC-N-VF.otf.log"
+  },
+  {
+    "command": [
+      "fontbakery",
+      "check-opentype",
+      "--skip-network",
+      "--no-colors",
+      "--json",
+      "baseline/fontbakery/ZevHeiTC-F-VF.ttf.json",
+      "inputs/VAR_TTF/ZevHeiTC-F-VF.ttf"
+    ],
+    "exit": 1,
+    "log": "baseline/fontbakery/ZevHeiTC-F-VF.ttf.log"
+  },
+  {
+    "command": [
+      "fontbakery",
+      "check-opentype",
+      "--skip-network",
+      "--no-colors",
+      "--json",
+      "baseline/fontbakery/ZevHeiTC-N-VF.ttf.json",
+      "inputs/VAR_TTF/ZevHeiTC-N-VF.ttf"
+    ],
+    "exit": 1,
+    "log": "baseline/fontbakery/ZevHeiTC-N-VF.ttf.log"
+  }
+]

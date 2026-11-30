@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-TW"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,"><title>岩序黑體｜測試字樣</title><style>
+@font-face{font-family:YN;src:url('./YanxuTest-N.woff2');font-weight:200 900;font-stretch:75% 125%}
+@font-face{font-family:YF;src:url('./YanxuTest-F.woff2');font-weight:200 900;font-stretch:75% 125%}
+*{box-sizing:border-box}body{background:#f5f2ec;color:#24251e;margin:0;font:16px/1.6 system-ui}main{max-width:1120px;margin:auto;padding:clamp(18px,4vw,52px)}
+h1{font:600 clamp(2rem,5vw,4rem)/1.15 system-ui;margin:0 0 12px}header{border-bottom:2px solid #323b30;padding-bottom:16px}p{margin:4px 0}
+textarea{display:block;width:100%;min-height:5em;margin:.3em 0 1em;padding:10px;background:white;color:inherit;font:inherit;border:1px solid #657061}
+.controls{display:flex;flex-wrap:wrap;gap:1em;align-items:center;margin:1em 0}.controls label{min-width:125px;flex:1}
+input{width:100%;accent-color:#365638}select{font:inherit;padding:.3em}section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+article{background:#fffefa;padding:clamp(10px,2vw,22px);border-top:3px solid #566c51;min-width:0}
+h2{font-size:1.1em;margin:0}.sample{font-size:clamp(20px,3vw,34px);line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;max-height:22rem;margin:1rem 0;line-break:strict;font-synthesis:none}
+.vertical .sample{writing-mode:vertical-rl;height:18rem;max-width:100%}.coverage{font:14px/1.5 system-ui;overflow-wrap:anywhere;color:#5a402b}
+footer{margin-top:1.5em}a{color:#284d35}output{font-variant-numeric:tabular-nums}
+</style><main><header><h1>岩序黑體</h1><p>本機測試字樣 · Yanxu Sans TC</p></header>
+<div class="controls" id="axes"></div><label for="text">試排文字</label><textarea id="text" maxlength="2000"></textarea>
+<label>書寫方向 <select id="mode"><option value="horizontal">橫排</option><option value="vertical">直排</option></select></label>
+<section id="cards"><article><h2>N · 完全拔腳</h2><div class="sample" style="font-family:YN,sans-serif"></div><p class="coverage"></p></article>
+<article><h2>F · 保留底腳</h2><div class="sample" style="font-family:YF,sans-serif"></div><p class="coverage"></p></article></section>
+<footer>測試用子集僅取自合成文案。<a href="./LICENSE.md">字型授權與上游歸屬</a></footer></main>
+<script src="./data.js"></script><script src="./preview.js"></script></html>

@@ -1,0 +1,15 @@
+# 岩序黑體 · Yanxu Sans TC
+
+源自宙黑體（Zev Hei TC）的繁體中文可變黑體。N 完全拔腳，F 保留底腳。兩款各保留 46,847 個 Unicode 碼位、38 組異體字序列，支援字重、字寬和字面間距三軸。
+
+## 下載
+
+在 [GitHub Releases](https://github.com/mruran/yanxu-sans-tc/releases) 找字型包。同款桌面字型選裝 OTF 或 TTF，不要同時安裝。網站優先使用 WOFF2，WOFF 作相容備援；完整字集檔案較大。
+
+RC1 是預發布候選，內嵌字型版號仍為 0.008。全量候選已完成 HarfBuzz 排版、Chrome 橫直排全字集與 OTS 檢查；保留上游兩項 Regular 相關 FontBakery 失敗。12 px 人眼判讀與 Kobo／讀墨試讀未簽核，沒有宣稱已定電子書嵌字格式。
+
+## 原始來源與授權
+
+[宙黑體固定來源](https://github.com/chiron-fonts/zev-hei-tc/tree/00274ad1962268eb06743ba956e051d1345a0688) · [SIL Open Font License 1.1 與完整歸屬](LICENSE.md) · [RC1 逐檔清單及雜湊](docs/rc1-manifest.json)
+
+`workflow/` 保留本機建置與檢查流程。上游輸入、虛擬環境和產生的測試資料不進 Git；`workflow/fetch.sh` 取回固定上游輸入，依階段執行工作流程以重建資料。下載字型不需要這些工具。

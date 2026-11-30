@@ -1,0 +1,416 @@
+{
+ "commit": "00274ad1962268eb06743ba956e051d1345a0688",
+ "license_blob": "2d1c972d2367704633c7f0b675bcf8dd58e01669",
+ "license_sha256": "9159835517d023b142c9c7cac335447489577c9144c802bcfdae30d637393aa8",
+ "local_revision": "rc1",
+ "fonts": [
+  {
+   "id": "N-otf-otf",
+   "group": "N-otf",
+   "file": "stage6/candidates/OTF/YanxuSansTCN.otf",
+   "source": "inputs/VAR_OTF/ZevHeiTC-N-VF.otf",
+   "sha256": "c06d9d7382a46f0988bf4a84f0af7b629ed09d383d253d197f108c09a366019b",
+   "bytes": 32559548,
+   "sfnt": "stage6/candidates/OTF/YanxuSansTCN.otf",
+   "source_sha256": "936ed6dec4e51faaa4dd7cc62705c07632e1be3eb99dbf8d7cf6e6db142e6335",
+   "source_bytes": 32559152,
+   "glyphs": 50507,
+   "axes": {
+    "wght": [
+     200.0,
+     200.0,
+     900.0
+    ],
+    "wdth": [
+     75.0,
+     100.0,
+     125.0
+    ],
+    "IDSP": [
+     0.0,
+     0.0,
+     500.0
+    ]
+   },
+   "instances": 96,
+   "revision": 0.00799560546875,
+   "version": "Version 0.008;hotconv 1.1.1;makeotfexe 2.6.0",
+   "cmap": 46847,
+   "uvs": 38
+  },
+  {
+   "id": "N-otf-woff2",
+   "group": "N-otf",
+   "file": "stage6/candidates/OTF/YanxuSansTCN.woff2",
+   "source": "inputs/VAR_OTF/ZevHeiTC-N-VF.otf",
+   "sha256": "392415926536c14ec807be8b416d1a7bda838c7b8e31acd78f971bad80fca0a3",
+   "bytes": 19770396,
+   "sfnt": "stage6/.work/N-otf-woff2.otf",
+   "source_sha256": "936ed6dec4e51faaa4dd7cc62705c07632e1be3eb99dbf8d7cf6e6db142e6335",
+   "source_bytes": 32559152,
+   "glyphs": 50507,
+   "axes": {
+    "wght": [
+     200.0,
+     200.0,
+     900.0
+    ],
+    "wdth": [
+     75.0,
+     100.0,
+     125.0
+    ],
+    "IDSP": [
+     0.0,
+     0.0,
+     500.0
+    ]
+   },
+   "instances": 96,
+   "revision": 0.00799560546875,
+   "version": "Version 0.008;hotconv 1.1.1;makeotfexe 2.6.0",
+   "cmap": 46847,
+   "uvs": 38
+  },
+  {
+   "id": "N-otf-woff",
+   "group": "N-otf",
+   "file": "stage6/candidates/OTF/YanxuSansTCN.woff",
+   "source": "inputs/VAR_OTF/ZevHeiTC-N-VF.otf",
+   "sha256": "51efac0add3aefb4d59dd5df26d2412871b64483d933f96946bf2aa6ff0c268c",
+   "bytes": 24668376,
+   "sfnt": "stage6/.work/N-otf-woff.otf",
+   "source_sha256": "936ed6dec4e51faaa4dd7cc62705c07632e1be3eb99dbf8d7cf6e6db142e6335",
+   "source_bytes": 32559152,
+   "glyphs": 50507,
+   "axes": {
+    "wght": [
+     200.0,
+     200.0,
+     900.0
+    ],
+    "wdth": [
+     75.0,
+     100.0,
+     125.0
+    ],
+    "IDSP": [
+     0.0,
+     0.0,
+     500.0
+    ]
+   },
+   "instances": 96,
+   "revision": 0.00799560546875,
+   "version": "Version 0.008;hotconv 1.1.1;makeotfexe 2.6.0",
+   "cmap": 46847,
+   "uvs": 38
+  },
+  {
+   "id": "F-otf-otf",
+   "group": "F-otf",
+   "file": "stage6/candidates/OTF/YanxuSansTCF.otf",
+   "source": "inputs/VAR_OTF/ZevHeiTC-F-VF.otf",
+   "sha256": "02ec0c7cec6b7e8d6c129fea507936723f1157fa2111f9a4a1ad07964f20931d",
+   "bytes": 32753668,
+   "sfnt": "stage6/candidates/OTF/YanxuSansTCF.otf",
+   "source_sha256": "83a542b91b53fc372e0e7d9f37b202993e28fd5ac9472ea2e64b848bd6050d0c",
+   "source_bytes": 32753272,
+   "glyphs": 50507,
+   "axes": {
+    "wght": [
+     200.0,
+     200.0,
+     900.0
+    ],
+    "wdth": [
+     75.0,
+     100.0,
+     125.0
+    ],
+    "IDSP": [
+     0.0,
+     0.0,
+     500.0
+    ]
+   },
+   "instances": 96,
+   "revision": 0.00799560546875,
+   "version": "Version 0.008;hotconv 1.1.1;makeotfexe 2.6.0",
+   "cmap": 46847,
+   "uvs": 38
+  },
+  {
+   "id": "F-otf-woff2",
+   "group": "F-otf",
+   "file": "stage6/candidates/OTF/YanxuSansTCF.woff2",
+   "source": "inputs/VAR_OTF/ZevHeiTC-F-VF.otf",
+   "sha256": "6a6b1d48e09e54907a0cfa867c5fb210ef04f66719c9f21d682a93c69d194bca",
+   "bytes": 19787508,
+   "sfnt": "stage6/.work/F-otf-woff2.otf",
+   "source_sha256": "83a542b91b53fc372e0e7d9f37b202993e28fd5ac9472ea2e64b848bd6050d0c",
+   "source_bytes": 32753272,
+   "glyphs": 50507,
+   "axes": {
+    "wght": [
+     200.0,
+     200.0,
+     900.0
+    ],
+    "wdth": [
+     75.0,
+     100.0,
+     125.0
+    ],
+    "IDSP": [
+     0.0,
+     0.0,
+     500.0
+    ]
+   },
+   "instances": 96,
+   "revision": 0.00799560546875,
+   "version": "Version 0.008;hotconv 1.1.1;makeotfexe 2.6.0",
+   "cmap": 46847,
+   "uvs": 38
+  },
+  {
+   "id": "F-otf-woff",
+   "group": "F-otf",
+   "file": "stage6/candidates/OTF/YanxuSansTCF.woff",
+   "source": "inputs/VAR_OTF/ZevHeiTC-F-VF.otf",
+   "sha256": "0c7dd670884b1f8b8f4d8b862a0d0973746935ed825f575baee41fd78893a748",
+   "bytes": 24713220,
+   "sfnt": "stage6/.work/F-otf-woff.otf",
+   "source_sha256": "83a542b91b53fc372e0e7d9f37b202993e28fd5ac9472ea2e64b848bd6050d0c",
+   "source_bytes": 32753272,
+   "glyphs": 50507,
+   "axes": {
+    "wght": [
+     200.0,
+     200.0,
+     900.0
+    ],
+    "wdth": [
+     75.0,
+     100.0,
+     125.0
+    ],
+    "IDSP": [
+     0.0,
+     0.0,
+     500.0
+    ]
+   },
+   "instances": 96,
+   "revision": 0.00799560546875,
+   "version": "Version 0.008;hotconv 1.1.1;makeotfexe 2.6.0",
+   "cmap": 46847,
+   "uvs": 38
+  },
+  {
+   "id": "N-ttf-ttf",
+   "group": "N-ttf",
+   "file": "stage6/candidates/TTF/YanxuSansTCN.ttf",
+   "source": "inputs/VAR_TTF/ZevHeiTC-N-VF.ttf",
+   "sha256": "4bfa86e3ad3a233c52ccc3813282c2fa9738a69d06690ff3a8988a8093b6ccfa",
+   "bytes": 58749328,
+   "sfnt": "stage6/candidates/TTF/YanxuSansTCN.ttf",
+   "source_sha256": "12c65b4948bb04c96f5cbfb6f262667a976cb2b1cb0570c01a44851b0bd675ad",
+   "source_bytes": 58748932,
+   "glyphs": 50507,
+   "axes": {
+    "wght": [
+     200.0,
+     200.0,
+     900.0
+    ],
+    "wdth": [
+     75.0,
+     100.0,
+     125.0
+    ],
+    "IDSP": [
+     0.0,
+     0.0,
+     500.0
+    ]
+   },
+   "instances": 96,
+   "revision": 0.00799560546875,
+   "version": "Version 0.008;hotconv 1.1.1;makeotfexe 2.6.0",
+   "cmap": 46847,
+   "uvs": 38
+  },
+  {
+   "id": "N-ttf-woff2",
+   "group": "N-ttf",
+   "file": "stage6/candidates/TTF/YanxuSansTCN.woff2",
+   "source": "inputs/VAR_TTF/ZevHeiTC-N-VF.ttf",
+   "sha256": "7f9a04eb2430660c924f9e38ab4567947b5b81073e2cb65823f8f1a18e335be5",
+   "bytes": 27249164,
+   "sfnt": "stage6/.work/N-ttf-woff2.ttf",
+   "source_sha256": "12c65b4948bb04c96f5cbfb6f262667a976cb2b1cb0570c01a44851b0bd675ad",
+   "source_bytes": 58748932,
+   "glyphs": 50507,
+   "axes": {
+    "wght": [
+     200.0,
+     200.0,
+     900.0
+    ],
+    "wdth": [
+     75.0,
+     100.0,
+     125.0
+    ],
+    "IDSP": [
+     0.0,
+     0.0,
+     500.0
+    ]
+   },
+   "instances": 96,
+   "revision": 0.00799560546875,
+   "version": "Version 0.008;hotconv 1.1.1;makeotfexe 2.6.0",
+   "cmap": 46847,
+   "uvs": 38
+  },
+  {
+   "id": "N-ttf-woff",
+   "group": "N-ttf",
+   "file": "stage6/candidates/TTF/YanxuSansTCN.woff",
+   "source": "inputs/VAR_TTF/ZevHeiTC-N-VF.ttf",
+   "sha256": "dfed4ef920d235bd73fe14f4b1b6bb9431bb364f3ea76f3d8ff9fdcde6cf60b1",
+   "bytes": 35545000,
+   "sfnt": "stage6/.work/N-ttf-woff.ttf",
+   "source_sha256": "12c65b4948bb04c96f5cbfb6f262667a976cb2b1cb0570c01a44851b0bd675ad",
+   "source_bytes": 58748932,
+   "glyphs": 50507,
+   "axes": {
+    "wght": [
+     200.0,
+     200.0,
+     900.0
+    ],
+    "wdth": [
+     75.0,
+     100.0,
+     125.0
+    ],
+    "IDSP": [
+     0.0,
+     0.0,
+     500.0
+    ]
+   },
+   "instances": 96,
+   "revision": 0.00799560546875,
+   "version": "Version 0.008;hotconv 1.1.1;makeotfexe 2.6.0",
+   "cmap": 46847,
+   "uvs": 38
+  },
+  {
+   "id": "F-ttf-ttf",
+   "group": "F-ttf",
+   "file": "stage6/candidates/TTF/YanxuSansTCF.ttf",
+   "source": "inputs/VAR_TTF/ZevHeiTC-F-VF.ttf",
+   "sha256": "13d44b9d7c41d1d7b2c0d1323551c155229f6d70e36998c20c4a2e78cb05bf62",
+   "bytes": 58979100,
+   "sfnt": "stage6/candidates/TTF/YanxuSansTCF.ttf",
+   "source_sha256": "ac74625fb1a4660cd029df1badf285a9cf2dd0cf5bbec58a078b12c8ad10c898",
+   "source_bytes": 58978704,
+   "glyphs": 50507,
+   "axes": {
+    "wght": [
+     200.0,
+     200.0,
+     900.0
+    ],
+    "wdth": [
+     75.0,
+     100.0,
+     125.0
+    ],
+    "IDSP": [
+     0.0,
+     0.0,
+     500.0
+    ]
+   },
+   "instances": 96,
+   "revision": 0.00799560546875,
+   "version": "Version 0.008;hotconv 1.1.1;makeotfexe 2.6.0",
+   "cmap": 46847,
+   "uvs": 38
+  },
+  {
+   "id": "F-ttf-woff2",
+   "group": "F-ttf",
+   "file": "stage6/candidates/TTF/YanxuSansTCF.woff2",
+   "source": "inputs/VAR_TTF/ZevHeiTC-F-VF.ttf",
+   "sha256": "30415f557c98c125782f172dca5e81dc7600e14be3161d32595495077cffa447",
+   "bytes": 27304912,
+   "sfnt": "stage6/.work/F-ttf-woff2.ttf",
+   "source_sha256": "ac74625fb1a4660cd029df1badf285a9cf2dd0cf5bbec58a078b12c8ad10c898",
+   "source_bytes": 58978704,
+   "glyphs": 50507,
+   "axes": {
+    "wght": [
+     200.0,
+     200.0,
+     900.0
+    ],
+    "wdth": [
+     75.0,
+     100.0,
+     125.0
+    ],
+    "IDSP": [
+     0.0,
+     0.0,
+     500.0
+    ]
+   },
+   "instances": 96,
+   "revision": 0.00799560546875,
+   "version": "Version 0.008;hotconv 1.1.1;makeotfexe 2.6.0",
+   "cmap": 46847,
+   "uvs": 38
+  },
+  {
+   "id": "F-ttf-woff",
+   "group": "F-ttf",
+   "file": "stage6/candidates/TTF/YanxuSansTCF.woff",
+   "source": "inputs/VAR_TTF/ZevHeiTC-F-VF.ttf",
+   "sha256": "da6ce2b6695f5d6a668d5d4398f3948bbbc66b054a77fea50dd86396d6fb3d9a",
+   "bytes": 35641844,
+   "sfnt": "stage6/.work/F-ttf-woff.ttf",
+   "source_sha256": "ac74625fb1a4660cd029df1badf285a9cf2dd0cf5bbec58a078b12c8ad10c898",
+   "source_bytes": 58978704,
+   "glyphs": 50507,
+   "axes": {
+    "wght": [
+     200.0,
+     200.0,
+     900.0
+    ],
+    "wdth": [
+     75.0,
+     100.0,
+     125.0
+    ],
+    "IDSP": [
+     0.0,
+     0.0,
+     500.0
+    ]
+   },
+   "instances": 96,
+   "revision": 0.00799560546875,
+   "version": "Version 0.008;hotconv 1.1.1;makeotfexe 2.6.0",
+   "cmap": 46847,
+   "uvs": 38
+  }
+ ]
+}
