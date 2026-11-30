@@ -6,7 +6,7 @@
 
 - [線上展示：N／F、可變軸與橫直排](https://mruran.github.io/yanxu-sans-tc/)
 - [完整 RC1 字型：fonts-dist 分支](https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts)
-- [GitHub Releases](https://github.com/mruran/yanxu-sans-tc/releases)（ZIP 發布入口；可先用字型分支下載）
+- [下載 RC1 ZIP 與 SHA-256](https://github.com/mruran/yanxu-sans-tc/releases/tag/v0.008-rc1)（四個字型包分開下載）
 
 只拉字型：
 
