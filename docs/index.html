@@ -11,11 +11,28 @@ article{background:#fffefa;padding:clamp(10px,2vw,22px);border-top:3px solid #56
 h2{font-size:1.1em;margin:0}.sample{font-size:clamp(20px,3vw,34px);line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;max-height:22rem;margin:1rem 0;line-break:strict;font-synthesis:none}
 .vertical .sample{writing-mode:vertical-rl;height:18rem;max-width:100%}.coverage{font:14px/1.5 system-ui;overflow-wrap:anywhere;color:#5a402b}
 @media(max-width:540px){section{grid-template-columns:1fr}}.downloads{display:block;margin-top:2rem;padding:1rem clamp(12px,3vw,28px);border:1px solid #657061;background:#fffefa}.downloads pre{overflow-x:auto;padding:.55rem .8rem;background:#eeeae2}.downloads ul{padding-left:1.4rem}.downloads h2{font-size:1.3em}footer{margin-top:1.5em}a{color:#284d35}output{font-variant-numeric:tabular-nums}
+
+.static-export { display:block; margin:1.2rem 0; padding:1rem; border:1px solid currentColor; border-radius:.4rem; }
+.static-export[hidden], #export-download[hidden], #export-face[hidden] { display:none; }
+.static-export p { margin:.5rem 0; }
+.static-export input, .static-export select, .static-export button { max-width:100%; width:auto; font:inherit; }
+#export-status { min-height:1.5em; overflow-wrap:anywhere; }
+.static-export h2 small { font-weight:normal; font-size:.8em; }
 </style><main><header><h1>岩序黑體</h1><p>Yanxu Sans TC · 繁體中文可變黑體</p></header>
 <div class="controls" id="axes"></div><label for="text">試排文字</label><textarea id="text" maxlength="2000"></textarea>
 <label>書寫方向 <select id="mode"><option value="horizontal">橫排</option><option value="vertical">直排</option></select></label>
 <section id="cards"><article><h2>N · 完全拔腳</h2><div class="sample" style="font-family:YN,sans-serif"></div><p class="coverage"></p></article>
 <article><h2>F · 保留底腳</h2><div class="sample" style="font-family:YF,sans-serif"></div><p class="coverage"></p></article></section>
+<section hidden class="static-export" id="static-export" aria-labelledby="export-heading">
+<h2 id="export-heading">匯出目前設定為靜態 TTF <small>實驗版</small></h2>
+<p>把目前軸值固定下來，輸出完整字集，不是網頁用的子集。匯出時會載入約 60 MB 的完整來源；首次另需下載約 13 MB 引擎，建議用桌面 Chrome。</p>
+<p>目前軸值：<output id="export-coords"></output></p>
+<label for="export-face">字型款式</label> <select id="export-face"></select>
+<p><label for="export-source">選取本機可變 TTF（選填）</label> <input id="export-source" type="file" accept=".ttf,font/ttf"></p>
+<p>完整版下載慢時，可先從 <a href="https://github.com/mruran/yanxu-sans-tc/releases/tag/v0.008-rc1">原 Release</a> 解壓相同款式的完整可變 TTF。檔案和試排文字不會由此工具上傳。</p>
+<p><button id="export-start" type="button">產生完整靜態 TTF</button> <button id="export-cancel" type="button" disabled>取消</button> <a id="export-download" hidden>下載靜態 TTF ZIP</a></p>
+<p id="export-status" role="status" aria-live="polite"></p>
+</section>
 <section class="downloads" aria-labelledby="download-heading" id="download">
 <h2 id="download-heading">下載完整字型 · RC1</h2>
 <p><a href="https://github.com/mruran/yanxu-sans-tc/releases/tag/v0.008-rc1">下載 RC1 ZIP 與 SHA-256</a> · <a href="https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts">瀏覽 12 個完整字型</a>。這裡的試字頁只載入少量字元，完整字型另供下載。</p>
@@ -29,4 +46,4 @@ h2{font-size:1.1em;margin:0}.sample{font-size:clamp(20px,3vw,34px);line-height:1
 <p>字型位於 <code>yanxu-fonts/fonts/</code>，附 OFL 授權與 SHA-256 清單。RC1 尚待 Kobo／讀墨實機簽核。</p>
 </section>
 <footer><p>展示頁只載入少量字元；未收錄字元會用你的系統字型代替。</p><p><a href="https://github.com/mruran/yanxu-sans-tc/releases/tag/v0.008-rc1">RC1 預發布</a> · <a href="https://github.com/mruran/yanxu-sans-tc">原始碼</a> · <a href="./LICENSE.md">字型授權與上游歸屬</a></p></footer></main>
-<script src="./data.js"></script><script src="./preview.js"></script></html>
+<script src="./data.js"></script><script src="./preview.js"></script><script type="module" src="export/ui.js"></script></html>
