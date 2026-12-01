@@ -6,7 +6,9 @@
 
 - [線上展示：N／F、可變軸與橫直排](https://mruran.github.io/yanxu-sans-tc/)
 - [完整 RC1 字型：fonts-dist 分支](https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts)
-- [下載 RC1 ZIP 與 SHA-256](https://github.com/mruran/yanxu-sans-tc/releases/tag/v0.008-rc1)（四個字型包分開下載）
+- [下載 RC1 ZIP 與 SHA-256](https://github.com/mruran/yanxu-sans-tc/releases/tag/v0.008-rc1)（SHA-256 清單涵蓋原四個可變字型包）
+- [靜態 Regular OTF（N／F）](https://github.com/mruran/yanxu-sans-tc/releases/download/v0.008-rc1/YanxuSansTC-Static-Regular-OTF.zip)（固定字重，不含可變軸）
+- [EPUB3 試讀包](https://github.com/mruran/yanxu-sans-tc/releases/download/v0.008-rc1/Yanxu-EPUB3-samples.zip)（橫／直排與嵌字對照，尚待 Kobo／讀墨實機驗收）
 
 只拉字型：
 
