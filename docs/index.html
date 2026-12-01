@@ -30,8 +30,9 @@ h2{font-size:1.1em;margin:0}.sample{font-size:clamp(20px,3vw,34px);line-height:1
 <label for="export-face">字型款式</label> <select id="export-face"></select>
 <p><label for="export-source">選取本機可變 TTF（選填）</label> <input id="export-source" type="file" accept=".ttf,font/ttf"></p>
 <p>完整版下載慢時，可先從 <a href="https://github.com/mruran/yanxu-sans-tc/releases/tag/v0.008-rc1">原 Release</a> 解壓相同款式的完整可變 TTF。檔案和試排文字不會由此工具上傳。</p>
-<p><button id="export-start" type="button">產生完整靜態 TTF</button> <button id="export-cancel" type="button" disabled>取消</button> <a id="export-download" hidden>下載靜態 TTF ZIP</a></p>
+<p><button id="export-start" type="button">產生完整靜態 TTF</button> <button id="export-cancel" type="button" disabled>取消</button></p>
 <p id="export-status" role="status" aria-live="polite"></p>
+<p><a id="export-download" aria-describedby="export-previous" hidden>下載靜態 TTF ZIP</a> <span id="export-previous" role="status" hidden>這個檔案是先前的設定，不是目前選取的設定。</span></p>
 </section>
 <section class="downloads" aria-labelledby="download-heading" id="download">
 <h2 id="download-heading">下載完整字型 · RC1</h2>
