@@ -1,0 +1,11 @@
+/* Shared design for the two independent specimen sites. */
+.type-tester{display:block;margin:1rem 0 1.25rem;padding:clamp(12px,3vw,22px);border:1px solid #8a9988;border-radius:8px;background:#fffefa}
+.type-tester-head{display:flex;align-items:baseline;justify-content:space-between;gap:.75rem}
+.type-tester-head label{font-weight:700;font-size:1.125rem}
+#type-count,.type-note,#type-help{font-size:.875rem;color:#435349}
+.type-tester p{margin:.35rem 0}
+.type-tester textarea{box-sizing:border-box;display:block;width:100%;min-height:7rem;margin:.55rem 0 .65rem;padding:.65rem .75rem;border:1px solid #657061;border-radius:5px;background:white;line-height:1.6;font-size:1rem;resize:vertical}
+.type-actions{display:flex;flex-wrap:wrap;gap:.45rem}
+.type-actions button{min-height:44px;padding:.35rem .85rem;font:inherit;color:#264531;background:#eff3eb;border:1px solid #657061;border-radius:5px;cursor:pointer}
+.type-tester :is(button,textarea):focus-visible{outline:3px solid #37654c;outline-offset:2px}
+.type-tester .type-note{margin-top:.55rem}

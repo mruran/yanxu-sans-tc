@@ -2,6 +2,8 @@
 <link rel="icon" href="data:,"><title>岩序黑體｜字型展示</title><style>
 @font-face{font-family:YN;src:url('./YanxuTest-N.woff2');font-weight:200 900;font-stretch:75% 125%}
 @font-face{font-family:YF;src:url('./YanxuTest-F.woff2');font-weight:200 900;font-stretch:75% 125%}
+@font-face{font-family:YN-Try;src:url('./YanxuTest-N-Try.woff2');font-weight:200 900;font-stretch:75% 125%;font-display:swap}
+@font-face{font-family:YF-Try;src:url('./YanxuTest-F-Try.woff2');font-weight:200 900;font-stretch:75% 125%;font-display:swap}
 *{box-sizing:border-box}body{background:#f5f2ec;color:#24251e;margin:0;font:16px/1.6 system-ui}main{max-width:1120px;margin:auto;padding:clamp(18px,4vw,52px)}
 h1{font:600 clamp(2rem,5vw,4rem)/1.15 system-ui;margin:0 0 12px}header{border-bottom:2px solid #323b30;padding-bottom:16px}p{margin:4px 0}
 textarea{display:block;width:100%;min-height:5em;margin:.3em 0 1em;padding:10px;background:white;color:inherit;font:inherit;border:1px solid #657061}
@@ -9,7 +11,7 @@ textarea{display:block;width:100%;min-height:5em;margin:.3em 0 1em;padding:10px;
 input{width:100%;accent-color:#365638}select{font:inherit;padding:.3em}section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 article{background:#fffefa;padding:clamp(10px,2vw,22px);border-top:3px solid #566c51;min-width:0}
 h2{font-size:1.1em;margin:0}.sample{font-size:clamp(20px,3vw,34px);line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;max-height:22rem;margin:1rem 0;line-break:strict;font-synthesis:none}
-.vertical .sample{writing-mode:vertical-rl;height:18rem;max-width:100%}.coverage{font:14px/1.5 system-ui;overflow-wrap:anywhere;color:#5a402b}
+.vertical .sample{writing-mode:vertical-rl;text-orientation:mixed;height:18rem;max-width:100%}.coverage{font:14px/1.5 system-ui;overflow-wrap:anywhere;color:#5a402b}
 @media(max-width:540px){section{grid-template-columns:1fr}}.downloads{display:block;margin-top:2rem;padding:1rem clamp(12px,3vw,28px);border:1px solid #657061;background:#fffefa}.downloads pre{overflow-x:auto;padding:.55rem .8rem;background:#eeeae2}.downloads ul{padding-left:1.4rem}.downloads h2{font-size:1.3em}footer{margin-top:1.5em}a{color:#284d35}output{font-variant-numeric:tabular-nums}
 
 .static-export { display:block; margin:1.2rem 0; padding:1rem; border:1px solid currentColor; border-radius:.4rem; }
@@ -18,8 +20,15 @@ h2{font-size:1.1em;margin:0}.sample{font-size:clamp(20px,3vw,34px);line-height:1
 .static-export input, .static-export select, .static-export button { max-width:100%; width:auto; font:inherit; }
 #export-status { min-height:1.5em; overflow-wrap:anywhere; }
 .static-export h2 small { font-weight:normal; font-size:.8em; }
-</style><main><header><h1>岩序黑體</h1><p>Yanxu Sans TC · 繁體中文可變黑體</p></header>
-<div class="controls" id="axes"></div><label for="text">試排文字</label><textarea id="text" maxlength="2000"></textarea>
+</style><link rel="stylesheet" href="./type-tester.css"><main><header><h1>岩序黑體</h1><p>Yanxu Sans TC｜繁體中文可變黑體</p></header>
+<section class="type-tester" aria-labelledby="type-title">
+<div class="type-tester-head"><label id="type-title" for="text">輸入文字試字</label><span id="type-count" aria-hidden="true"></span></div>
+<p id="type-help">可直接輸入或貼上文字，下方兩欄會同步更新。 用「句號與標點」看看橫排、直排的差別。</p>
+<textarea id="text" aria-describedby="type-help" rows="4" maxlength="2000" placeholder="在這裡輸入或貼上文字" spellcheck="false"></textarea>
+<div class="type-actions"><button id="punctuation" type="button">句號與標點</button><button id="reset" type="button">還原樣張</button></div>
+<p class="type-note">句號用全形「。」；小數點保留半形，例如 3.5。</p>
+</section>
+<div class="controls" id="axes"></div>
 <label>書寫方向 <select id="mode"><option value="horizontal">橫排</option><option value="vertical">直排</option></select></label>
 <section id="cards"><article><h2>N · 完全拔腳</h2><div class="sample" style="font-family:YN,sans-serif"></div><p class="coverage"></p></article>
 <article><h2>F · 保留底腳</h2><div class="sample" style="font-family:YF,sans-serif"></div><p class="coverage"></p></article></section>
@@ -36,15 +45,15 @@ h2{font-size:1.1em;margin:0}.sample{font-size:clamp(20px,3vw,34px);line-height:1
 </section>
 <section class="downloads" aria-labelledby="download-heading" id="download">
 <h2 id="download-heading">下載完整字型 · RC1</h2>
-<p><a href="https://github.com/mruran/yanxu-sans-tc/releases/tag/v0.008-rc1">下載 RC1 ZIP 與 SHA-256</a> · <a href="https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts">瀏覽 12 個完整字型</a>。這裡的試字頁只載入少量字元，完整字型另供下載。</p>
-<p><a href="https://github.com/mruran/yanxu-sans-tc/releases/download/v0.008-rc1/YanxuSansTC-Static-Regular-OTF.zip">下載靜態 Regular OTF（N／F）</a>（固定字重，不含可變軸） · <a href="https://github.com/mruran/yanxu-sans-tc/releases/download/v0.008-rc1/Yanxu-EPUB3-samples.zip">下載 EPUB3 試讀包</a>（尚待 Kobo／讀墨實機驗收）。</p>
+<p><a href="https://github.com/mruran/yanxu-sans-tc/releases/tag/v0.008-rc1">下載 RC1 ZIP 與 SHA-256</a> · <a href="https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts">瀏覽 12 個完整字型</a></p>
+<p><a href="https://github.com/mruran/yanxu-sans-tc/releases/download/v0.008-rc1/YanxuSansTC-Static-Regular-OTF.zip">下載靜態 Regular OTF（N／F）</a>（固定字重，不含可變軸） · <a href="https://github.com/mruran/yanxu-sans-tc/releases/download/v0.008-rc1/Yanxu-EPUB3-samples.zip">下載 EPUB3 試讀包</a>（樣書已在測試用 Kobo／讀墨通過）</p>
 <ul>
 <li>桌面安裝：<a href="https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts/desktop/otf">OTF</a> 或 <a href="https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts/desktop/ttf">TTF</a>，同款擇一。</li>
 <li>網站：<a href="https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts/web/otf">OTF 輪廓</a>或<a href="https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts/web/ttf">TTF 輪廓</a>，優先用 WOFF2，WOFF 作備援。</li>
 </ul>
 <p>只拉字型，不含開發階段測試產物：</p>
 <pre><code>git clone --single-branch --branch fonts-dist https://github.com/mruran/yanxu-sans-tc.git yanxu-fonts</code></pre>
-<p>字型位於 <code>yanxu-fonts/fonts/</code>，附 OFL 授權與 SHA-256 清單。RC1 尚待 Kobo／讀墨實機簽核。</p>
+<p>字型位於 <code>yanxu-fonts/fonts/</code>，附 OFL 授權與 SHA-256 清單。完整字型與展示用子集分開提供。</p>
 </section>
-<footer><p>展示頁只載入少量字元；未收錄字元會用你的系統字型代替。</p><p><a href="https://github.com/mruran/yanxu-sans-tc/releases/tag/v0.008-rc1">RC1 預發布</a> · <a href="https://github.com/mruran/yanxu-sans-tc">原始碼</a> · <a href="./LICENSE.md">字型授權與上游歸屬</a></p></footer></main>
-<script src="./data.js"></script><script src="./preview.js"></script><script type="module" src="export/ui.js"></script></html>
+<footer><p>展示版涵蓋常用繁體字、英數與標點。未收錄的字會以系統字型顯示。</p><p><a href="https://github.com/mruran/yanxu-sans-tc/releases/tag/v0.008-rc1">RC1 預發布</a> · <a href="https://github.com/mruran/yanxu-sans-tc">原始碼</a> · <a href="./LICENSE.md">字型授權與上游歸屬</a> · <a href="./CLDR-LICENSE.txt">試字字集來源授權</a></p></footer></main>
+<script src="./data.js?v=try-1"></script><script src="./preview.js?v=try-1"></script><script type="module" src="export/ui.js"></script></html>
