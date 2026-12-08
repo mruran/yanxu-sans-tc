@@ -38,15 +38,15 @@ h2{font-size:1.1em;margin:0}.sample{font-size:clamp(20px,3vw,34px);line-height:1
 <p>目前軸值：<output id="export-coords"></output></p>
 <label for="export-face">字型款式</label> <select id="export-face"></select>
 <p><label for="export-source">選取本機可變 TTF（選填）</label> <input id="export-source" type="file" accept=".ttf,font/ttf"></p>
-<p>完整版下載慢時，可先從 <a href="https://github.com/mruran/yanxu-sans-tc/releases/tag/v0.008-rc1">原 Release</a> 解壓相同款式的完整可變 TTF。檔案和試排文字不會由此工具上傳。</p>
+<p>完整版下載慢時，可先從 <a href="https://github.com/mruran/yanxu-sans-tc/releases/tag/v0.008">正式版 Release</a> 解壓相同款式的完整可變 TTF。檔案和試排文字不會由此工具上傳。</p>
 <p><button id="export-start" type="button">產生完整靜態 TTF</button> <button id="export-cancel" type="button" disabled>取消</button></p>
 <p id="export-status" role="status" aria-live="polite"></p>
 <p><a id="export-download" aria-describedby="export-previous" hidden>下載靜態 TTF ZIP</a> <span id="export-previous" role="status" hidden>這個檔案是先前的設定，不是目前選取的設定。</span></p>
 </section>
 <section class="downloads" aria-labelledby="download-heading" id="download">
-<h2 id="download-heading">下載完整字型 · RC1</h2>
-<p><a href="https://github.com/mruran/yanxu-sans-tc/releases/tag/v0.008-rc1">下載 RC1 ZIP 與 SHA-256</a> · <a href="https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts">瀏覽 12 個完整字型</a></p>
-<p><a href="https://github.com/mruran/yanxu-sans-tc/releases/download/v0.008-rc1/YanxuSansTC-Static-Regular-OTF.zip">下載靜態 Regular OTF（N／F）</a>（固定字重，不含可變軸） · <a href="https://github.com/mruran/yanxu-sans-tc/releases/download/v0.008-rc1/Yanxu-EPUB3-samples.zip">下載 EPUB3 試讀包</a>（樣書已在測試用 Kobo／讀墨通過）</p>
+<h2 id="download-heading">下載完整字型 · v0.008</h2>
+<p><a href="https://github.com/mruran/yanxu-sans-tc/releases/tag/v0.008">下載正式版 ZIP 與 SHA-256</a> · <a href="https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts">瀏覽 12 個完整字型</a></p>
+<p><a href="https://github.com/mruran/yanxu-sans-tc/releases/download/v0.008/YanxuSansTC-Static-Regular-OTF.zip">下載靜態 Regular OTF（N／F）</a>（固定字重，不含可變軸）</p>
 <ul>
 <li>桌面安裝：<a href="https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts/desktop/otf">OTF</a> 或 <a href="https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts/desktop/ttf">TTF</a>，同款擇一。</li>
 <li>網站：<a href="https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts/web/otf">OTF 輪廓</a>或<a href="https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts/web/ttf">TTF 輪廓</a>，優先用 WOFF2，WOFF 作備援。</li>
@@ -55,5 +55,5 @@ h2{font-size:1.1em;margin:0}.sample{font-size:clamp(20px,3vw,34px);line-height:1
 <pre><code>git clone --single-branch --branch fonts-dist https://github.com/mruran/yanxu-sans-tc.git yanxu-fonts</code></pre>
 <p>字型位於 <code>yanxu-fonts/fonts/</code>，附 OFL 授權與 SHA-256 清單。完整字型與展示用子集分開提供。</p>
 </section>
-<footer><p>展示版涵蓋常用繁體字、英數與標點。未收錄的字會以系統字型顯示。</p><p><a href="https://github.com/mruran/yanxu-sans-tc/releases/tag/v0.008-rc1">RC1 預發布</a> · <a href="https://github.com/mruran/yanxu-sans-tc">原始碼</a> · <a href="./LICENSE.md">字型授權與上游歸屬</a> · <a href="./CLDR-LICENSE.txt">試字字集來源授權</a></p></footer></main>
+<footer><p>展示版涵蓋常用繁體字、英數與標點。未收錄的字會以系統字型顯示。</p><p><a href="https://github.com/mruran/yanxu-sans-tc/releases/tag/v0.008">正式版 v0.008</a> · <a href="https://github.com/mruran/yanxu-sans-tc">原始碼</a> · <a href="./LICENSE.md">字型授權與上游歸屬</a> · <a href="./CLDR-LICENSE.txt">試字字集來源授權</a></p></footer></main>
 <script src="./data.js?v=try-1"></script><script src="./preview.js?v=try-1"></script><script type="module" src="export/ui.js"></script></html>

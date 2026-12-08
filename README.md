@@ -5,10 +5,9 @@
 ## 試字與下載
 
 - [線上展示：N／F、可變軸與橫直排](https://mruran.github.io/yanxu-sans-tc/)
-- [完整 RC1 字型：fonts-dist 分支](https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts)
-- [下載 RC1 ZIP 與 SHA-256](https://github.com/mruran/yanxu-sans-tc/releases/tag/v0.008-rc1)（SHA-256 清單涵蓋原四個可變字型包）
-- [靜態 Regular OTF（N／F）](https://github.com/mruran/yanxu-sans-tc/releases/download/v0.008-rc1/YanxuSansTC-Static-Regular-OTF.zip)（固定字重，不含可變軸）
-- [EPUB3 試讀包](https://github.com/mruran/yanxu-sans-tc/releases/download/v0.008-rc1/Yanxu-EPUB3-samples.zip)（橫／直排與嵌字對照，尚待 Kobo／讀墨實機驗收）
+- [完整字型：fonts-dist 分支](https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts)
+- [下載正式版 v0.008 與 SHA-256](https://github.com/mruran/yanxu-sans-tc/releases/tag/v0.008)（SHA-256 清單涵蓋五個 ZIP）
+- [靜態 Regular OTF（N／F）](https://github.com/mruran/yanxu-sans-tc/releases/download/v0.008/YanxuSansTC-Static-Regular-OTF.zip)（固定字重，不含可變軸）
 
 只拉字型：
 
@@ -16,7 +15,7 @@
 git clone --single-branch --branch fonts-dist https://github.com/mruran/yanxu-sans-tc.git yanxu-fonts
 ```
 
-字型在 `yanxu-fonts/fonts/`，共 12 個 RC1 檔案，不含開發階段測試產物。
+字型在 `yanxu-fonts/fonts/`，共 12 個完整字型檔，不含開發階段測試產物。
 
 | 用途 | 資料夾 | 怎麼選 |
 | --- | --- | --- |
@@ -25,7 +24,7 @@ git clone --single-branch --branch fonts-dist https://github.com/mruran/yanxu-sa
 
 字型分支附原文 OFL 與 SHA-256 清單。下載後可執行 `cd yanxu-fonts/fonts && shasum -a 256 -c SHA256SUMS.txt`。
 
-RC1 是預發布候選，內嵌字型版號仍為 0.008。全量候選已完成 HarfBuzz 排版、Chrome 橫直排全字集與 OTS 檢查；保留上游兩項 Regular 相關 FontBakery 失敗。12 px 人眼判讀與 Kobo／讀墨試讀未簽核，沒有宣稱已定電子書嵌字格式。
+正式版 v0.008 沿用 RC1 的字型檔，安裝過 RC1 不需重裝。全量字型已完成 HarfBuzz 橫直排與 OTS 檢查，仍有兩項上游 Regular 相關 FontBakery 例外。
 
 ## 原始來源與授權
 
