@@ -1,0 +1,122 @@
+<!doctype html><html lang="zh-Hant-TW"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>岩切二版｜千字文</title>
+<style>
+:root{color-scheme:light;--ink:#223128;--olive:#4c614e;--line:#bac0af;--paper:#f7f5eb;--accent:#a24b34}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:22px clamp(14px,5vw,64px) 45px}header,footer,.intro,.controls,.group{display:flex;align-items:center;justify-content:space-between;gap:12px}header{padding-bottom:14px;border-bottom:1px solid var(--olive)}header small{letter-spacing:.15em;font:12px Georgia,serif}.intro{justify-content:flex-start;gap:24px;margin:22px 0}.intro h1{font:500 clamp(48px,8vw,82px)/1.12 var(--active),sans-serif;margin:0}.intro p{margin:4px 0;color:var(--olive);font-size:15px}.stamp{font:400 75px/1 var(--active),sans-serif;color:var(--accent);border:1px solid var(--accent);padding:4px;line-height:1.12}.controls{justify-content:flex-start;flex-wrap:wrap;padding:13px 0;border-block:1px solid var(--line);gap:10px 20px}.group{gap:5px}select,input,button{font:inherit;color:inherit}select{padding:4px 5px;background:var(--paper);border:1px solid #a4aa99;border-radius:3px}input[type=range]{width:95px;accent-color:var(--olive)}#axes{border-top:0;padding:8px 0}#axes[hidden]{display:none}.sheet,.column-labels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.sheet{border-bottom:1px solid var(--line)}
+.column-labels{position:sticky;top:0;background:var(--paper);border-block:1px solid var(--olive);z-index:1}
+.column-labels span{padding:8px 12px}.column-labels span+span{color:var(--accent)}
+.prose{min-width:0;padding:16px 12px;margin:0;font:400 calc(clamp(17px,2.65vw,30px) * var(--text-scale,1))/1.65 var(--face),sans-serif;font-synthesis:none;font-variation-settings:var(--settings,normal);letter-spacing:.025em}
+.prose.base{--face:var(--base)}.prose.cut{--face:var(--active)}
+.prose+.prose,.column-labels span+span{box-shadow:inset 1px 0 var(--line)}
+.verse{display:block}.phrase{display:inline-block;max-width:100%;overflow-wrap:anywhere}
+.v .prose{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(2.35em,100%),1fr));direction:rtl;align-items:start;gap:12px 0}
+.v .verse{writing-mode:vertical-rl;direction:ltr;white-space:nowrap;justify-self:center}
+.v .phrase{display:inline}
+.status{color:var(--olive);font-size:13px;min-height:1.4em}footer{margin-top:20px;flex-wrap:wrap;font-size:13px}a{color:var(--olive)}
+@media(max-width:500px){.stamp{font-size:52px}.controls{gap:8px 12px}.intro{gap:15px}.prose,.column-labels span{padding:10px 6px}}
+.glyph{all:unset;display:inline;font:inherit;font-variation-settings:inherit;letter-spacing:inherit;writing-mode:inherit;cursor:zoom-in}
+.glyph:hover,.glyph:focus-visible{background:#e1e6d7}.glyph:focus-visible{outline:2px solid var(--olive)}
+#detail{width:min(90vw,760px);box-sizing:border-box;border:1px solid var(--olive);padding:16px;color:var(--ink);background:var(--paper)}
+#detail::backdrop{background:rgb(20 29 23 / .52)}
+.detail-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.detail-head h2{margin:0;font-size:18px}
+.samples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));text-align:center}
+.samples div{border-top:1px solid var(--line);padding-top:8px}.samples div+div{border-left:1px solid var(--line)}
+.sample{display:block;font:400 min(23vw,200px)/1.5 var(--base);font-variation-settings:var(--settings);font-synthesis:none}
+.sample.cut{font-family:var(--active)}
+.v .sample{writing-mode:vertical-rl;inline-size:max-content;margin:auto}
+#detail{--original:#0072b2;--revision:#db6000;--overlap:#002b00}
+.detail-modes{display:flex;gap:16px;border:0;padding:0;margin:0 0 12px}.detail-modes input{accent-color:var(--olive)}
+#detail.overlay .samples{grid-template-columns:1fr;background:white;isolation:isolate}
+#detail.overlay .samples div{grid-area:1/1;border:0;padding:0;mix-blend-mode:multiply}
+#detail.overlay .samples .caption{display:none}
+#detail.overlay .sample{font-size:min(32vw,28vh,240px);color:var(--original)}
+#detail.overlay .sample.cut{color:var(--revision)}
+.legend{display:none}
+#detail.overlay .legend{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin-top:10px;font-size:14px}
+.legend span::before{content:"";display:inline-block;width:.75em;height:.75em;margin-right:.35em;background:var(--original)}
+.legend span:nth-child(2)::before{background:var(--revision)}.legend span:last-child::before{background:var(--overlap)}
+</style>
+<main><header><strong>岩序黑體　岩切二版</strong><small>v0.010-rc1 預覽版</small></header>
+<nav aria-label="試讀導覽"><a href="../">返回字型展示</a> · <a href="https://github.com/mruran/yanxu-sans-tc/releases/download/v0.010-rc1/Yanxu-Rockcut-02-Colab.zip">下載 v0.010-rc1 全套 ZIP</a> · <a href="https://github.com/mruran/yanxu-sans-tc/releases/download/v0.010-rc1/SHA256SUMS.txt">SHA-256 校驗檔</a></nav>
+<div class="intro"><span class="stamp">點</span><div><h1>千字文</h1><p>梁 · 周興嗣</p></div></div>
+<div class="controls">
+
+<label>款式 <select id="variant"><option>N</option><option>F</option></select></label>
+<label>字型 <select id="kind"><option value="Regular">靜態 Regular</option><option value="VF">三軸可變</option></select></label>
+<label>版式 <select id="mode"><option value="horizontal">橫排</option><option value="vertical">直排</option></select></label>
+<div class="group"><label for="textSize">字級</label><input type="range" id="textSize" min="75" max="300" step="5" value="100" aria-valuetext="100%"><output for="textSize" id="textSizeValue">100%</output></div></div>
+<div id="axes" class="controls" hidden></div><p class="status" id="status" role="status"></p>
+<div class="column-labels"><span>原字</span><span>岩切二版</span></div><div id="reader"></div><footer><a href="https://zh.wikisource.org/w/index.php?title=千字文&amp;oldid=13033228">《千字文》底本 · 維基文庫（𡓜 依該本異文作「牆」）</a><a href="text.txt">正文純文字</a><a href="https://github.com/mruran/yanxu-sans-tc/releases/download/v0.010-rc1/Yanxu-Rockcut-02-Colab.zip">下載 v0.010-rc1 全套 ZIP</a> · <a href="https://github.com/mruran/yanxu-sans-tc/releases/download/v0.010-rc1/SHA256SUMS.txt">SHA-256 校驗檔</a><a href="LICENSE.md">OFL 授權</a></footer></main>
+<dialog id="detail" aria-labelledby="detailTitle">
+<div class="detail-head"><h2 id="detailTitle">單字對照</h2><form method="dialog"><button autofocus>關閉</button></form></div>
+<fieldset class="detail-modes" aria-label="單字比較方式"><label><input type="radio" name="comparison" value="side" checked> 並排</label><label><input type="radio" name="comparison" value="overlay"> 疊圖</label></fieldset>
+<div class="samples"><div><span class="caption">原字</span><span class="sample" id="originalGlyph"></span></div><div><span class="caption">岩切二版</span><span class="sample cut" id="cutGlyph"></span></div></div>
+<div class="legend"><span>僅原字</span><span>僅岩切二版</span><span>兩版重合</span></div>
+</dialog>
+<script>
+const el=id=>document.getElementById(id),params=new URLSearchParams(location.search), loaded=new Map();
+for(const id of ['variant','kind','mode']){if([...el(id).options].some(o=>o.value===params.get(id)))el(id).value=params.get(id)}
+for(const [tag,name,min,max,val] of [['wght','字重',200,900,400],['wdth','字寬',75,125,100],['IDSP','漢字增距',0,500,0]]){
+ const label=document.createElement('label');label.className='group';label.textContent=name+' ';const input=document.createElement('input'),out=document.createElement('output');input.type='range';input.min=min;input.max=max;input.value=val;input.id=tag;out.id=tag+'Out';out.textContent=val;label.append(input,out);el('axes').append(label);input.oninput=()=>{out.textContent=input.value;settings()}
+}
+el('textSize').oninput=()=>{
+ const slider=el('textSize'),label=slider.value+'%';
+ el('reader').style.setProperty('--text-scale',slider.valueAsNumber/100);
+ slider.setAttribute('aria-valuetext',label);
+ el('textSizeValue').value=label;
+};
+function settings(){document.documentElement.style.setProperty('--settings',el('kind').value==='VF'?['wght','wdth','IDSP'].map(k=>'"'+k+'" '+el(k).value).join(','):'normal');document.querySelector('.stamp').style.fontVariationSettings='var(--settings)'}
+let token=0;
+function loadFace(key,variable){
+ if(!loaded.has(key)){
+  const face=new FontFace(key,'url(type/'+key+'.woff2)',{weight:variable?'200 900':'400'});
+  loaded.set(key,face.load().then(f=>document.fonts.add(f)).catch(e=>{loaded.delete(key);throw e}));
+ }
+ return loaded.get(key);
+}
+async function update(){
+ const seq=++token,variant=el('variant').value,kind=el('kind').value,mode=el('mode').value;
+ const suffix=variant+'-'+kind,base='base-'+suffix,cut='cut-'+suffix;
+ document.body.classList.toggle('v',mode==='vertical');el('axes').hidden=kind!=='VF';settings();
+ el('status').textContent='正在載入兩款字型…';
+ try{
+  await Promise.all([loadFace(base,kind==='VF'),loadFace(cut,kind==='VF')]);
+  if(seq!==token)return;
+  const root=document.documentElement.style;
+  root.setProperty('--base','"'+base+'"');root.setProperty('--active','"'+cut+'"');
+  el('status').textContent=variant+' · '+(kind==='VF'?'三軸可變':'Regular 400')+'　｜　全文 1,000 字　·　點字放大';
+  history.replaceState(null,'','?'+new URLSearchParams({mode,variant,kind}));
+ }catch(e){if(seq===token)el('status').textContent='字型載入失敗，請重新整理。'}
+}
+for(const id of ['variant','kind','mode'])el(id).onchange=update;
+document.querySelector('.detail-modes').addEventListener('change',event=>{
+ el('detail').classList.toggle('overlay',event.target.value==='overlay');
+});
+el('reader').addEventListener('click',event=>{
+ const glyph=event.target.closest('.glyph');
+ if(!glyph)return;
+ el('originalGlyph').textContent=el('cutGlyph').textContent=glyph.textContent;
+ el('detail').showModal();
+});
+fetch('text.txt').then(r=>{if(!r.ok)throw Error(r.status);return r.text()}).then(t=>{
+ const lines=t.trim().split(/\r?\n/);
+ for(let i=0;i<lines.length;i+=5){
+  const sheet=document.createElement('section');sheet.className='sheet';
+  const base=document.createElement('p');base.className='prose base';base.setAttribute('aria-label','原字');
+  for(const line of lines.slice(i,i+5)){
+   const verse=document.createElement('span');verse.className='verse';
+   for(const phrase of [line.slice(0,4)+'，',line.slice(4)+'。']){
+    const span=document.createElement('span');span.className='phrase';for(const char of phrase){
+     if(char==='，'||char==='。'){span.append(char);continue}
+     const glyph=document.createElement('button');glyph.type='button';glyph.className='glyph';glyph.textContent=char;
+     glyph.setAttribute('aria-haspopup','dialog');span.append(glyph);
+    }
+    verse.append(span);
+   }
+   base.append(verse);
+  }
+  const cut=base.cloneNode(true);cut.className='prose cut';cut.setAttribute('aria-label','岩切二版');
+  sheet.append(base,cut);el('reader').append(sheet);
+ }
+ return update();
+}).catch(()=>el('status').textContent='正文載入失敗。')
+</script></html>

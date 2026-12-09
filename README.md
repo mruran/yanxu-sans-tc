@@ -2,6 +2,12 @@
 
 源自宙黑體（Zev Hei TC）的繁體中文可變黑體。N 完全拔腳，F 保留底腳。兩款各保留 46,847 個 Unicode 碼位、38 組異體字序列，支援字重、字寬和字面間距三軸。
 
+## 岩切二版預覽 v0.010-rc1
+
+[開啟《千字文》對照頁](https://mruran.github.io/yanxu-sans-tc/rockcut-02/)。原字在左，岩切二版在右，可切換橫排與直排。點任一字即可放大，選「疊圖」查看原字獨有的藍色、岩切二版獨有的橘色及兩版重合的深綠色。
+
+[下載 24 檔全套 ZIP](https://github.com/mruran/yanxu-sans-tc/releases/download/v0.010-rc1/Yanxu-Rockcut-02-Colab.zip) · [SHA-256 校驗檔](https://github.com/mruran/yanxu-sans-tc/releases/download/v0.010-rc1/SHA256SUMS.txt)。內含 N、F 兩款的靜態 Regular 與三軸可變版，各有 OTF、TTF 及對應的 WOFF、WOFF2。
+
 ## 試字與下載
 
 - [線上展示：N／F、可變軸與橫直排](https://mruran.github.io/yanxu-sans-tc/)
