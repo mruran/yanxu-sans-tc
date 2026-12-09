@@ -20,7 +20,9 @@ h2{font-size:1.1em;margin:0}.sample{font-size:clamp(20px,3vw,34px);line-height:1
 .static-export input, .static-export select, .static-export button { max-width:100%; width:auto; font:inherit; }
 #export-status { min-height:1.5em; overflow-wrap:anywhere; }
 .static-export h2 small { font-weight:normal; font-size:.8em; }
-</style><link rel="stylesheet" href="./type-tester.css"><main><header><h1>岩序黑體</h1><p>Yanxu Sans TC｜繁體中文可變黑體</p><p><a href="./rockcut-02/">《千字文》原字與岩切二版對照</a> · <a href="https://github.com/mruran/yanxu-sans-tc/releases/download/v0.010-rc1/Yanxu-Rockcut-02-Colab.zip">下載 v0.010-rc1 全套 ZIP</a> · <a href="https://github.com/mruran/yanxu-sans-tc/releases/download/v0.010-rc1/SHA256SUMS.txt">SHA-256 校驗檔</a></p></header>
+.mast{display:flex;justify-content:space-between;align-items:center;margin-bottom:1.1rem;font-size:.95rem}.downloads li{margin:.45em 0}.downloads code{overflow-wrap:anywhere}
+</style><link rel="stylesheet" href="./type-tester.css"><main><header><div class="mast"><span>Yanxu Sans TC</span><a href="#download">下載字型 ↓</a></div>
+<h1>岩序黑體</h1><p>岩切二版 v0.010-rc1 預覽 · <a href="./rockcut-02/">《千字文》原字與岩切二版對照</a> · <a href="./rockcut-02/?mode=vertical">直排展示</a></p></header>
 <section class="type-tester" aria-labelledby="type-title">
 <div class="type-tester-head"><label id="type-title" for="text">輸入文字試字</label><span id="type-count" aria-hidden="true"></span></div>
 <p id="type-help">可直接輸入或貼上文字，下方兩欄會同步更新。 用「句號與標點」看看橫排、直排的差別。</p>
@@ -44,9 +46,18 @@ h2{font-size:1.1em;margin:0}.sample{font-size:clamp(20px,3vw,34px);line-height:1
 <p><a id="export-download" aria-describedby="export-previous" hidden>下載靜態 TTF ZIP</a> <span id="export-previous" role="status" hidden>這個檔案是先前的設定，不是目前選取的設定。</span></p>
 </section>
 <section class="downloads" aria-labelledby="download-heading" id="download">
-<h2 id="download-heading">下載完整字型 · v0.008</h2>
+<h2 id="download-heading">我該下載哪個？</h2>
+<p><strong>第一次安裝，建議選正式版的靜態 Regular。</strong> <a href="https://github.com/mruran/yanxu-sans-tc/releases/download/v0.008/YanxuSansTC-Static-Regular-OTF.zip">下載 v0.008 Regular OTF（約 15 MB）</a>，解壓縮後先選 N 款，喜歡保留底腳則選 F 款。</p>
+<ul>
+<li><strong>Windows</strong>　對解壓後的 OTF 按右鍵選「安裝」，再到文書或排版軟體選取岩序黑體。</li>
+<li><strong>Mac</strong>　按兩下 OTF，在「字體簿」按「安裝」，再回到文件選字型。</li>
+<li><strong>iPhone、iPad</strong>　若閱讀或排版 App 有「匯入字型」，選取它支援的 OTF 或 TTF。也可透過支援匯入的字體管理 App 安裝，供相容的文件 App 使用。</li>
+<li><strong>Android 手機、平板</strong>　在支援自訂字型的閱讀或編輯 App 中匯入字型。若 App 限用 TTF，請選下方岩切預覽套件內的靜態 TTF。系統字型設定依機型而異。</li>
+</ul>
+<p><strong>想安裝展示中的岩切二版？</strong> <a href="https://github.com/mruran/yanxu-sans-tc/releases/download/v0.010-rc1/Yanxu-Rockcut-02-Colab.zip">下載 v0.010-rc1 全套 ZIP（約 649 MiB）</a>，解壓後從 <code>fonts/Regular/TTF/</code> 選 <code>YanxuRockcut02-N-Regular.ttf</code> 或 F 款。支援三軸調整的排版軟體可選 <code>fonts/VF/TTF/</code>。 <a href="https://github.com/mruran/yanxu-sans-tc/releases/download/v0.010-rc1/SHA256SUMS.txt">SHA-256 校驗檔</a></p>
+<p>只想比較字形，可直接看<a href="./rockcut-02/">《千字文》線上展示</a>。點字即可放大並切換疊圖。</p>
+<h3>正式版 v0.008 的其他下載</h3>
 <p><a href="https://github.com/mruran/yanxu-sans-tc/releases/tag/v0.008">下載正式版 ZIP 與 SHA-256</a> · <a href="https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts">瀏覽 12 個完整字型</a></p>
-<p><a href="https://github.com/mruran/yanxu-sans-tc/releases/download/v0.008/YanxuSansTC-Static-Regular-OTF.zip">下載靜態 Regular OTF（N／F）</a>（固定字重，不含可變軸）</p>
 <ul>
 <li>桌面安裝：<a href="https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts/desktop/otf">OTF</a> 或 <a href="https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts/desktop/ttf">TTF</a>，同款擇一。</li>
 <li>網站：<a href="https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts/web/otf">OTF 輪廓</a>或<a href="https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts/web/ttf">TTF 輪廓</a>，優先用 WOFF2，WOFF 作備援。</li>

@@ -10,6 +10,8 @@
 
 ## 試字與下載
 
+第一次安裝可先選正式版 v0.008 的靜態 Regular OTF。想使用岩切二版，請從預覽 ZIP 的 `fonts/Regular/TTF/` 選取 N 或 F。[依裝置選擇下載與安裝方式](https://mruran.github.io/yanxu-sans-tc/#download)
+
 - [線上展示：N／F、可變軸與橫直排](https://mruran.github.io/yanxu-sans-tc/)
 - [完整字型：fonts-dist 分支](https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts)
 - [下載正式版 v0.008 與 SHA-256](https://github.com/mruran/yanxu-sans-tc/releases/tag/v0.008)（SHA-256 清單涵蓋五個 ZIP）
