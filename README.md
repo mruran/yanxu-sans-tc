@@ -6,7 +6,7 @@
 
 [開啟《千字文》對照頁](https://mruran.github.io/yanxu-sans-tc/rockcut-02/)。原字在左，岩切二版在右，可切換橫排與直排。點任一字即可放大，選「疊圖」查看原字獨有的藍色、岩切二版獨有的橘色及兩版重合的深綠色。
 
-[下載 24 檔全套 ZIP](https://github.com/mruran/yanxu-sans-tc/releases/download/v0.010-rc1/Yanxu-Rockcut-02-Colab.zip) · [SHA-256 校驗檔](https://github.com/mruran/yanxu-sans-tc/releases/download/v0.010-rc1/SHA256SUMS.txt)。內含 N、F 兩款的靜態 Regular 與三軸可變版，各有 OTF、TTF 及對應的 WOFF、WOFF2。
+[下載 24 檔全套 ZIP（680.84 MB）](https://github.com/mruran/yanxu-sans-tc/releases/download/v0.010-rc1/Yanxu-Rockcut-02-Colab.zip) · [SHA-256 校驗檔](https://github.com/mruran/yanxu-sans-tc/releases/download/v0.010-rc1/SHA256SUMS.txt)。內含 N、F 兩款的靜態 Regular 與三軸可變版，各有 OTF、TTF 及對應的 WOFF、WOFF2。
 
 ## 試字與下載
 
@@ -15,7 +15,7 @@
 - [線上展示：N／F、可變軸與橫直排](https://mruran.github.io/yanxu-sans-tc/)
 - [完整字型：fonts-dist 分支](https://github.com/mruran/yanxu-sans-tc/tree/fonts-dist/fonts)
 - [下載正式版 v0.008 與 SHA-256](https://github.com/mruran/yanxu-sans-tc/releases/tag/v0.008)（SHA-256 清單涵蓋五個 ZIP）
-- [靜態 Regular OTF（N／F）](https://github.com/mruran/yanxu-sans-tc/releases/download/v0.008/YanxuSansTC-Static-Regular-OTF.zip)（固定字重，不含可變軸）
+- [靜態 Regular OTF（N／F，15.61 MB）](https://github.com/mruran/yanxu-sans-tc/releases/download/v0.008/YanxuSansTC-Static-Regular-OTF.zip)（固定字重，不含可變軸）
 
 只拉字型：
 
